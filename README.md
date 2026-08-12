@@ -1,7 +1,9 @@
+
+
 # Simulating a quantum computer using a classical computer
 
 
-This notebook contains a quantum simulator built from scratch using basic libararies. The simulator performs the following functions:
+This notebook contains a quantum simulator built from scratch using basic libraries. The simulator performs the following functions:
 
 *   Initialize a state
 *   Run a program by calculating for each gate, a matrix operator and then applying it to the qubits
